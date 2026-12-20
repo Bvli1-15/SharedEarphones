@@ -361,10 +361,11 @@
     caret-color: var(--se-ink) !important;
     outline: none !important;
 }
+/* 一句话没写的时候什么都不显示，但那块地方照样能点进去写 */
 #se-root #se-card textarea.se-longtext::placeholder {
-    color: var(--se-ink) !important;
-    -webkit-text-fill-color: var(--se-ink) !important;
-    opacity: .45 !important;
+    color: transparent !important;
+    -webkit-text-fill-color: transparent !important;
+    opacity: 0 !important;
 }
 #se-root #se-card textarea.se-longtext:focus,
 #se-root #se-card textarea.se-longtext:focus-visible { background: transparent !important; outline: none !important; box-shadow: none !important; }
